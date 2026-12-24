@@ -141,6 +141,11 @@
             border-radius: 8px;
             box-shadow: 0 4px 6px rgba(0,0,0,0.05);
             border-top: 4px solid #006b3f;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-3px);
         }
         .card.featured-nursing {
             border-top: 5px solid #d9534f;
@@ -201,6 +206,7 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            gap: 10px;
         }
         .badge-free {
             background: #d4edda;
@@ -210,7 +216,6 @@
             font-size: 0.8rem;
             font-weight: bold;
             display: inline-block;
-            margin-bottom: 8px;
             width: fit-content;
         }
         /* Quiz Section */
@@ -353,5 +358,5 @@
         <nav>
             <a href="#departments">Departments</a>
             <a href="#exams">2015–2018 Exams</a>
-            <a href="#practice">Free 5 Questions</a>
-            <a href="#payment">Pay 500 ETB</a>
+
+        
